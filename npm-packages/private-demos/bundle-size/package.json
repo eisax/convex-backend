@@ -2,11 +2,11 @@
   "name": "bundle-size",
   "version": "0.0.0",
   "scripts": {
-    "dev-vite": "vite",
+    "dev-vite": "node init && vite",
     "analyze": "npm run build && npm run analyze-webpack && npm run analyze-esbuild && ./analyze.mjs",
     "analyze-webpack": "webpack-cli && webpack-cli --profile --json > dist/webpack-stats.json",
     "analyze-esbuild": "esbuild src/main.tsx --bundle --minify --metafile=dist/esbuild.json --outfile=dist/esbuild-output --define:process.env.NODE_ENV='\"production\"'",
-    "build": "rm -rf dist && tsc && vite build && mv parcel-bundle-buddy.json dist",
+    "build": "node init && rm -rf dist && tsc && vite build && mv parcel-bundle-buddy.json dist",
     "clean": "rm -rf dist"
   },
   "dependencies": {

@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "dev": "npm run start",
-    "start": "rm -r docs/api 2>/dev/null; docusaurus start --port $(detect 3000)",
-    "build": "rm -r docs/api 2>/dev/null; docusaurus build && cp _redirects build/",
+    "dev": "node init && npm run start",
+    "start": "node init && rm -r docs/api 2>/dev/null; docusaurus start --port $(detect 3000)",
+    "build": "node init && rm -r docs/api 2>/dev/null; docusaurus build && cp _redirects build/",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",

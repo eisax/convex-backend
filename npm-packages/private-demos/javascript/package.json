@@ -2,8 +2,8 @@
   "name": "javascript",
   "version": "0.0.0",
   "scripts": {
-    "dev": "vite",
-    "build": "rm -rf dist &&  vite build",
+    "dev": "node init && vite",
+    "build": "node init && rm -rf dist &&  vite build",
     "clean": "",
     "serve": "vite preview"
   },

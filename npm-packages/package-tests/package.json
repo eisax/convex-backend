@@ -4,7 +4,7 @@
   "description": "Tests based on the convex tarball by using \"injected\": true in the package.json.",
   "main": "index.js",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "test": "vitest run"
   },
   "dependencies": {

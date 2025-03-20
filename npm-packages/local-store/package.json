@@ -2,7 +2,7 @@
   "name": "local-store",
   "version": "0.0.0",
   "scripts": {
-    "build": "tsc -p ."
+    "build": "node init && tsc -p ."
   },
   "dependencies": {
     "async-channel": "^0.2.0",

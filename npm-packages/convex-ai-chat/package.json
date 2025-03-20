@@ -15,13 +15,13 @@
     "./react/styles-docs.css": "./css/styles-docs.css"
   },
   "scripts": {
-    "build": "npm run clean && npm run build-css && npm run build-css-docs && npm run build:esm 2> /dev/null && npm run build:cjs 2> /dev/null",
+    "build": "node init && npm run clean && npm run build-css && npm run build-css-docs && npm run build:esm 2> /dev/null && npm run build:cjs 2> /dev/null",
     "clean": "rm -rf css cjs esm",
-    "build:esm": "esbuild lib/**/*.tsx --outdir=esm --outbase=lib --loader:.ts=ts --loader:.tsx=tsx --platform=node --bundle=false",
-    "build:cjs": "esbuild lib/**/*.tsx --outdir=cjs --outbase=lib --loader:.ts=ts --loader:.tsx=tsx --platform=node --bundle=false --format=cjs && echo '{\"type\": \"commonjs\"}' > cjs/package.json",
-    "build-css": "tailwindcss -i ./lib/react/styles.css -o ./css/styles.css 2> /dev/null",
-    "build-css-docs": "tailwindcss -c ./docs.tailwind.config.ts -i ./lib/react/styles.css -o ./css/styles-docs.css 2> /dev/null",
-    "dev": "convex dev",
+    "build:esm": "node init && esbuild lib/**/*.tsx --outdir=esm --outbase=lib --loader:.ts=ts --loader:.tsx=tsx --platform=node --bundle=false",
+    "build:cjs": "node init && esbuild lib/**/*.tsx --outdir=cjs --outbase=lib --loader:.ts=ts --loader:.tsx=tsx --platform=node --bundle=false --format=cjs && echo '{\"type\": \"commonjs\"}' > cjs/package.json",
+    "build-css": "node init && tailwindcss -i ./lib/react/styles.css -o ./css/styles.css 2> /dev/null",
+    "build-css-docs": "node init && tailwindcss -c ./docs.tailwind.config.ts -i ./lib/react/styles.css -o ./css/styles-docs.css 2> /dev/null",
+    "dev": "node init && convex dev",
     "watch": "chokidar 'lib/**/*.tsx' 'lib/**/*.ts' -c 'npm run build:esm'",
     "watch-css": "tailwindcss -i ./lib/react/styles.css -o ./css/styles.css --watch",
     "watch-css-docs": "tailwindcss -c ./docs.tailwind.config.ts -i ./lib/react/styles.css -o ./css/styles-docs.css --watch"
