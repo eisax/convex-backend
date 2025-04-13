@@ -7,6 +7,8 @@ from dotenv import load_dotenv
 
 from convex import ConvexClient
 
+import utils.transport
+import utils.session
 parser = argparse.ArgumentParser(
     prog="Text Importer",
     description="Imports text files from dataset files a specific format",

@@ -5,9 +5,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "vinxi dev",
-    "build": "vinxi build",
-    "start": "vinxi start"
+    "dev": "node init && vinxi dev",
+    "build": "node init && vinxi build",
+    "start": "node init && vinxi start"
   },
   "keywords": [],
   "author": "",

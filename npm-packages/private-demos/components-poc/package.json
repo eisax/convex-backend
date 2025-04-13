@@ -3,8 +3,8 @@
   "type": "module",
   "version": "0.0.0",
   "scripts": {
-    "build": "tsc --noEmit",
-    "dev": "convex dev"
+    "build": "node init && tsc --noEmit",
+    "dev": "node init && convex dev"
   },
   "dependencies": {
     "convex": "workspace:*",

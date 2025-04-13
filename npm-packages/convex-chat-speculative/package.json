@@ -2,8 +2,8 @@
   "name": "convex-chat-speculative",
   "version": "0.0.0",
   "scripts": {
-    "dev": "vite",
-    "build": "rm -rf dist && tsc && vite build",
+    "dev": "node init && vite",
+    "build": "node init && rm -rf dist && tsc && vite build",
     "clean": "",
     "serve": "vite preview"
   },
