@@ -2,10 +2,10 @@
   "name": "retention-tester",
   "version": "0.0.0",
   "scripts": {
-    "dev": "npm-run-all --parallel dev:backend dev:frontend",
-    "build": "vite build",
-    "dev:backend": "convex dev",
-    "dev:frontend": "vite --open --clearScreen false",
+    "dev": "node init && npm-run-all --parallel dev:backend dev:frontend",
+    "build": "node init && vite build",
+    "dev:backend": "node init && convex dev",
+    "dev:frontend": "node init && vite --open --clearScreen false",
     "predev": "convex dev --until-success"
   },
   "dependencies": {

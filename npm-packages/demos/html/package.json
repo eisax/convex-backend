@@ -2,8 +2,8 @@
   "name": "html",
   "version": "0.0.0",
   "scripts": {
-    "dev": "convex dev",
-    "build": "echo build steps are for squares"
+    "dev": "node init && convex dev",
+    "build": "node init && echo build steps are for squares"
   },
   "devDependencies": {
     "convex": "workspace:*",

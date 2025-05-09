@@ -10,6 +10,6 @@
     "@types/node": "^18.17.0"
   },
   "scripts": {
-    "build": ""
+    "build": "node init && "
   }
 }

@@ -12,9 +12,9 @@
   },
   "types": "dist/esm/index.d.ts",
   "scripts": {
-    "build": "rm -rf dist && npm run build-esm && npm run build-cjs",
-    "build-esm": "tsc",
-    "build-cjs": "tsc --module commonjs --outDir dist/cjs --target es2015 && echo '{\"type\": \"commonjs\"}' > dist/cjs/package.json",
+    "build": "node init && rm -rf dist && npm run build-esm && npm run build-cjs",
+    "build-esm": "node init && tsc",
+    "build-cjs": "node init && tsc --module commonjs --outDir dist/cjs --target es2015 && echo '{\"type\": \"commonjs\"}' > dist/cjs/package.json",
     "clean": "rm -rf dist",
     "prepare": "npm run build",
     "test": "NODE_OPTIONS=--experimental-vm-modules jest --passWithNoTests",
