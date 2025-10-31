@@ -2,7 +2,7 @@
   "name": "static-codegen",
   "version": "0.0.0",
   "scripts": {
-    "build": "",
+    "build": "node init && ",
     "lint": "eslint .",
     "test": "vitest run --typecheck"
   },

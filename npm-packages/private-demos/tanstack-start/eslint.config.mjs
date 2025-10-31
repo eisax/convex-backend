@@ -6,4 +6,4 @@ export default defineConfig([
   ...tanstackConfig,
   ...convexPlugin.configs.recommended,
   globalIgnores(['convex/_generated', 'dist']),
-])
+]);

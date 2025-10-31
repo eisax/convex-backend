@@ -2,8 +2,8 @@
   "name": "test-data",
   "version": "0.0.0",
   "scripts": {
-    "build": "tsc -p convex/tsconfig.json",
-    "dev": "convex dev"
+    "build": "node init && tsc -p convex/tsconfig.json",
+    "dev": "node init && convex dev"
   },
   "dependencies": {
     "convex": "workspace:*",

@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "dev": "npm run start",
-    "start": "node scripts/start-dev.js",
-    "build": "node scripts/build-docs.js",
+    "dev": "node init && npm run start",
+    "start": "node init && node scripts/start-dev.js",
+    "build": "node init && node scripts/build-docs.js",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",

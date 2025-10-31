@@ -5,8 +5,8 @@
   "type": "module",
   "sideEffects": false,
   "scripts": {
-    "build": "npm run build:generated && tsc --noEmit",
-    "build:generated": "python3 scripts/build-convexServerTypes.py",
+    "build": "node init && npm run build:generated && tsc --noEmit",
+    "build:generated": "node init && python3 scripts/build-convexServerTypes.py",
     "lint": "bash scripts/checkNode20.sh && eslint ./src --ext .js,.jsx,.ts,.tsx --ignore-pattern '**/*.stories.tsx'",
     "lint:fix": "bash scripts/checkNode20.sh && eslint --fix ./src --ext .js,.jsx,.ts,.tsx --ignore-pattern '**/*.stories.tsx'"
   },

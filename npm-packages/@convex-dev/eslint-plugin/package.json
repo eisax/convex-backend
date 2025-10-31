@@ -4,7 +4,7 @@
   "license": "Apache-2.0",
   "type": "module",
   "scripts": {
-    "build": "tshy",
+    "build": "node init && tshy",
     "test": "vitest run && node src/scripts/check-version.mjs",
     "test:types": "tsc --noEmit",
     "test:watch": "vitest",

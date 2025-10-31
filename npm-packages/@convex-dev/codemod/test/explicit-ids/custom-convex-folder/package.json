@@ -3,10 +3,10 @@
   "private": true,
   "version": "0.0.0",
   "scripts": {
-    "dev": "convex dev",
+    "dev": "node init && convex dev",
     "predev": "convex dev --until-success && convex dashboard",
     "logs": "convex logs",
-    "build": ""
+    "build": "node init && "
   },
   "dependencies": {
     "convex": "workspace:*"

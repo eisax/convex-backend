@@ -5,7 +5,7 @@
   "description": "",
   "type": "module",
   "scripts": {
-    "build": "npm run generateApiSpec && node version-check.mjs && zshy",
+    "build": "node init && npm run generateApiSpec && node version-check.mjs && zshy",
     "prepack": "node src/scripts/dont-publish-alpha-as-latest.mjs",
     "test": "echo 0",
     "typecheck": "tsc --noEmit",

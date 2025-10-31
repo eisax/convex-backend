@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "convex dev",
-    "build": "tsc"
+    "dev": "node init && convex dev",
+    "build": "node init && tsc"
   },
   "dependencies": {
     "convex": "workspace:*",

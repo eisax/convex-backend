@@ -5,12 +5,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "npx convex dev --once && concurrently -r npm:dev:web npm:dev:convex",
-    "dev:web": "vite dev",
-    "dev:ts": "tsc -b -w",
-    "dev:convex": "npx convex dev",
-    "build": "vite build && tsc --noEmit",
-    "start": "node .output/server/index.mjs"
+    "dev": "node init && npx convex dev --once && concurrently -r npm:dev:web npm:dev:convex",
+    "dev:web": "node init && vite dev",
+    "dev:ts": "node init && tsc -b -w",
+    "dev:convex": "node init && npx convex dev",
+    "build": "node init && vite build && tsc --noEmit",
+    "start": "node init && node .output/server/index.mjs"
   },
   "keywords": [],
   "author": "",

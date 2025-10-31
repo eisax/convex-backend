@@ -3,8 +3,8 @@
   "private": true,
   "version": "0.0.0",
   "scripts": {
-    "build": "rm -rf dist && tsc && esbuild index.ts --bundle --sourcemap --outfile=dist/scenario-runner.js --platform=node --log-level=warning",
-    "start": "node dist/scenario-runner.js",
+    "build": "node init && rm -rf dist && tsc && esbuild index.ts --bundle --sourcemap --outfile=dist/scenario-runner.js --platform=node --log-level=warning",
+    "start": "node init && node dist/scenario-runner.js",
     "lint": "eslint convex --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
   },
   "bin": "dist/scenario-runner.mjs",
