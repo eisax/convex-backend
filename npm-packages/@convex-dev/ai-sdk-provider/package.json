@@ -10,7 +10,7 @@
     "directory": "npm-packages/@convex-dev/ai-sdk-provider"
   },
   "scripts": {
-    "build": "tshy",
+    "build": "node init && tshy",
     "test": "vitest run --typecheck",
     "test:types": "tsc --noEmit",
     "prepublishOnly": "npm run build",

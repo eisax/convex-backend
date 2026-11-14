@@ -6,6 +6,8 @@ from itertools import chain, islice
 from convex import ConvexClient
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 parser = argparse.ArgumentParser(
     prog="Text Importer",
     description="Imports text files from dataset files a specific format",

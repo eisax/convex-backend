@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/bundle-web-globals.mjs",
+    "build": "node init && node scripts/bundle-web-globals.mjs",
     "clean": "rm -rf dist"
   },
   "devDependencies": {

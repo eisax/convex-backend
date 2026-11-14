@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "storybook": "storybook dev --no-open",
-    "build": "storybook build",
+    "build": "node init && storybook build",
     "test-storybook": "vitest --project=storybook",
     "generate-docs-screenshots": "tsx scripts/generate-docs-screenshots.ts"
   },

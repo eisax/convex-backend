@@ -5,10 +5,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "convex dev --start 'vite dev'",
-    "dev:ts": "tsc -b -w",
-    "build": "vite build && tsc --noEmit",
-    "start": "node .output/server/index.mjs"
+    "dev": "node init && convex dev --start 'vite dev'",
+    "dev:ts": "node init && tsc -b -w",
+    "build": "node init && vite build && tsc --noEmit",
+    "start": "node init && node .output/server/index.mjs"
   },
   "keywords": [],
   "author": "",

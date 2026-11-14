@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "convex dev --start 'node setup.mjs --once && vite'",
-    "build": "tsc -b && vite build"
+    "dev": "node init && convex dev --start 'node setup.mjs --once && vite'",
+    "build": "node init && tsc -b && vite build"
   },
   "dependencies": {
     "@convex-dev/auth": "^0.0.94",

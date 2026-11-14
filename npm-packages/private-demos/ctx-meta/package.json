@@ -2,7 +2,7 @@
   "name": "ctx-meta",
   "version": "0.0.0",
   "scripts": {
-    "build": "",
+    "build": "node init && ",
     "test": ""
   },
   "dependencies": {

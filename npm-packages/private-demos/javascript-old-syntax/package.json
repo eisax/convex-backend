@@ -2,8 +2,8 @@
   "name": "javascript-old-syntax",
   "version": "0.0.0",
   "scripts": {
-    "dev": "convex dev --start 'vite --open'",
-    "build": "vite build"
+    "dev": "node init && convex dev --start 'vite --open'",
+    "build": "node init && vite build"
   },
   "dependencies": {
     "convex": "workspace:*",

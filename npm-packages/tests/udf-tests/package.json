@@ -20,7 +20,7 @@
     "@types/chai": "~5.2.3"
   },
   "scripts": {
-    "build": "",
+    "build": "node init && ",
     "test": "tsc -p convex && tsc -p wpt-import",
     "generate_crypto_interop_data": "tsx src/generate_crypto_interop_data.ts",
     "consume_crypto_interop_data": "tsx src/consume_crypto_interop_data.ts",

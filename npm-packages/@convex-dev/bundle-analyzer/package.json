@@ -20,7 +20,7 @@
     "node": ">=22.0.0"
   },
   "scripts": {
-    "build": "node build.mjs",
+    "build": "node init && node build.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "prepublishOnly": "npm run build",

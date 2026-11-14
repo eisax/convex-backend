@@ -10,7 +10,7 @@
     "directory": "npm-packages/@convex-dev/eslint-plugin"
   },
   "scripts": {
-    "build": "tshy",
+    "build": "node init && tshy",
     "test": "vitest run && node src/scripts/version-check.mjs",
     "test:types": "tsc --noEmit",
     "test:watch": "vitest",

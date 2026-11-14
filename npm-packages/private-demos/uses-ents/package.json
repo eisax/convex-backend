@@ -2,8 +2,8 @@
   "name": "uses-ents",
   "version": "0.0.0",
   "scripts": {
-    "dev": "vite",
-    "build": "shx rm -rf dist && tsc && vite build",
+    "dev": "node init && vite",
+    "build": "node init && shx rm -rf dist && tsc && vite build",
     "codegen": "convex codegen",
     "lint": "eslint .",
     "serve": "vite preview"

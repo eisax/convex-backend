@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "build": "tsc --project ./tsconfig.build.json",
+    "build": "node init && tsc --project ./tsconfig.build.json",
     "typecheck": "tsc --noEmit",
-    "dev": "convex dev --typecheck-components",
+    "dev": "node init && convex dev --typecheck-components",
     "codegen": "convex codegen --component-dir ./src/component",
     "prepublishOnly": "npm run build",
     "prepack": "node node10stubs.mjs",

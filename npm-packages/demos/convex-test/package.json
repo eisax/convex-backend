@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "build": "tsc -p convex/tsconfig.json --noEmit",
-    "dev": "convex dev",
+    "build": "node init && tsc -p convex/tsconfig.json --noEmit",
+    "dev": "node init && convex dev",
     "test": "vitest",
     "test:once": "vitest run",
     "test:debug": "vitest --inspect-brk --no-file-parallelism",

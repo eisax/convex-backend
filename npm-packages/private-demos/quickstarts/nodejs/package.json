@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "build": ""
+    "build": "node init && "
   },
   "dependencies": {
     "convex": "workspace:*",

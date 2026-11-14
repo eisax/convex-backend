@@ -9,7 +9,7 @@
     "directory": "npm-packages/@convex-dev/workos"
   },
   "scripts": {
-    "build": "node version-check.mjs && zshy",
+    "build": "node init && node version-check.mjs && zshy",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "npm run build",

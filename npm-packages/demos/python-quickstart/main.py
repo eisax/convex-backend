@@ -3,6 +3,8 @@ import os
 from convex import ConvexClient
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 load_dotenv(".env.local")
 CONVEX_URL = os.getenv("CONVEX_URL")
 # or you can hardcode your deployment URL instead

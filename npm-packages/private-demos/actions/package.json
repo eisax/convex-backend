@@ -2,8 +2,8 @@
   "name": "actions",
   "version": "0.0.0",
   "scripts": {
-    "dev": "vite",
-    "build": "shx rm -rf dist && tsc && vite build",
+    "dev": "node init && vite",
+    "build": "node init && shx rm -rf dist && tsc && vite build",
     "lint": "eslint .",
     "serve": "vite preview"
   },

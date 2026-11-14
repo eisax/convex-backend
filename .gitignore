@@ -5,3 +5,4 @@ convex_local_storage/
 .DS_Store
 .turbo/
 # testing 123
+config.bat

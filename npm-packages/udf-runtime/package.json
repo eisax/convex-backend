@@ -2,7 +2,7 @@
   "name": "udf-runtime",
   "version": "0.0.0",
   "scripts": {
-    "build": "tsc --noEmit"
+    "build": "node init && tsc --noEmit"
   },
   "dependencies": {
     "object-inspect": "^1.12.0",

@@ -2,8 +2,8 @@
   "name": "convex-tour-chat-0",
   "version": "0.0.0",
   "scripts": {
-    "dev": "convex dev --run init --start 'vite --open'",
-    "build": "tsc && vite build"
+    "dev": "node init && convex dev --run init --start 'vite --open'",
+    "build": "node init && tsc && vite build"
   },
   "dependencies": {
     "@faker-js/faker": "^10.0.0",

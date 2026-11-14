@@ -11,7 +11,7 @@
   },
   "scripts": {
     "postinstall": "node ./install-browser.mjs",
-    "build": "tsc",
+    "build": "node init && tsc",
     "test-relational-data-modeling": "node ./dist/relational-data-modeling.js",
     "test-users-and-auth": "node ./dist/users-and-auth.js",
     "test-tutorial": "node ./dist/tutorial.js",

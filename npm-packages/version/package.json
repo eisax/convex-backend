@@ -3,10 +3,10 @@
   "private": true,
   "version": "1.0.0",
   "scripts": {
-    "dev": "convex dev",
+    "dev": "node init && convex dev",
     "test": "vitest run --typecheck",
-    "dev:test": "vitest --typecheck",
-    "build": "convex typecheck 2>&1"
+    "dev:test": "node init && vitest --typecheck",
+    "build": "node init && convex typecheck 2>&1"
   },
   "dependencies": {
     "arktype": "^2.1.20",

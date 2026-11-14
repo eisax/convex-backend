@@ -2,8 +2,8 @@
   "name": "users-and-auth",
   "version": "0.0.0",
   "scripts": {
-    "dev": "convex dev --start 'vite --open'",
-    "build": "tsc --noEmit && vite build"
+    "dev": "node init && convex dev --start 'vite --open'",
+    "build": "node init && tsc --noEmit && vite build"
   },
   "dependencies": {
     "@auth0/auth0-react": "2.15.1",

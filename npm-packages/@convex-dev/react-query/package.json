@@ -4,8 +4,8 @@
   "license": "Apache-2.0",
   "type": "module",
   "scripts": {
-    "dev": "convex dev --start 'vite --open'",
-    "build": "tshy",
+    "dev": "node init && convex dev --start 'vite --open'",
+    "build": "node init && tshy",
     "lint": "eslint .",
     "preview": "vite preview",
     "test:types": "tsc --noEmit",

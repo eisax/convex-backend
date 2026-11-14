@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "convex dev --start 'next dev'",
-    "build": "tsc && next build",
-    "start": "next start",
+    "dev": "node init && convex dev --start 'next dev'",
+    "build": "node init && tsc && next build",
+    "start": "node init && next start",
     "lint": "eslint ."
   },
   "dependencies": {

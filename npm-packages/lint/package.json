@@ -5,7 +5,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": ""
+    "build": "node init && "
   },
   "devDependencies": {
     "@convex-dev/eslint-plugin": "workspace:*",

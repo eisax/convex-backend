@@ -18,8 +18,8 @@
     "bin": "./src/index.ts"
   },
   "scripts": {
-    "build": "node version-check.mjs && zshy && tsc-alias -p tsconfig.json",
-    "dev": "zshy && tsc-alias -p tsconfig.json && node ./dist/index.cjs",
+    "build": "node init && node version-check.mjs && zshy && tsc-alias -p tsconfig.json",
+    "dev": "node init && zshy && tsc-alias -p tsconfig.json && node ./dist/index.cjs",
     "test": "vitest",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "npm run build",

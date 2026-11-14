@@ -9,6 +9,6 @@
     "@types/node": "^22.0.0"
   },
   "scripts": {
-    "build": ""
+    "build": "node init && "
   }
 }

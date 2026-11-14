@@ -2,8 +2,8 @@
   "name": "typescript-demo",
   "version": "0.0.0",
   "scripts": {
-    "dev": "convex dev --start 'vite --open'",
-    "build": "tsc --noEmit && vite build"
+    "dev": "node init && convex dev --start 'vite --open'",
+    "build": "node init && tsc --noEmit && vite build"
   },
   "dependencies": {
     "convex": "workspace:*",

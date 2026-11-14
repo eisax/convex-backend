@@ -2,8 +2,8 @@
   "name": "system-tables",
   "version": "0.0.0",
   "scripts": {
-    "dev": "convex dev --typecheck=disable --start 'vite --open'",
-    "build": "tsc --noEmit && vite build"
+    "dev": "node init && convex dev --typecheck=disable --start 'vite --open'",
+    "build": "node init && tsc --noEmit && vite build"
   },
   "dependencies": {
     "convex": "workspace:*",

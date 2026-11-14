@@ -12,9 +12,9 @@
   },
   "types": "dist/esm/index.d.ts",
   "scripts": {
-    "build": "shx rm -rf dist && npm run build-esm && npm run build-cjs",
-    "build-esm": "tsc",
-    "build-cjs": "tsc --module commonjs --outDir dist/cjs --target es2015 && echo '{\"type\": \"commonjs\"}' > dist/cjs/package.json",
+    "build": "node init && shx rm -rf dist && npm run build-esm && npm run build-cjs",
+    "build-esm": "node init && tsc",
+    "build-cjs": "node init && tsc --module commonjs --outDir dist/cjs --target es2015 && echo '{\"type\": \"commonjs\"}' > dist/cjs/package.json",
     "clean": "shx rm -rf dist",
     "test": "vitest",
     "test-esm": "node -e 'import(\"./dist/esm/index.js\")'"

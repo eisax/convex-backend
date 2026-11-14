@@ -187,7 +187,7 @@
     "convex-bundled": "bin/main.js"
   },
   "scripts": {
-    "build": "npm run generateApiSpec && uv run --script scripts/build.py 2>&1",
+    "build": "node init && npm run generateApiSpec && uv run --script scripts/build.py 2>&1",
     "bundle-server": "node scripts/bundle-server.mjs",
     "clean": "shx rm -rf dist tmpDist*",
     "lint": "eslint . --cache",

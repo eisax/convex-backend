@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "convex dev --start 'vite --open'",
-    "build": "tsc && vite build"
+    "dev": "node init && convex dev --start 'vite --open'",
+    "build": "node init && tsc && vite build"
   },
   "dependencies": {
     "convex": "workspace:*",
